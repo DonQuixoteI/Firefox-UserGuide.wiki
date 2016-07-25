@@ -1,1 +1,1 @@
-Welcome to the Firefox User Guide wiki!
+Firefox User Guide Wiki
